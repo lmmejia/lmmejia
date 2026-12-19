@@ -3,13 +3,12 @@
 
 <img src="./assets/banner.svg?v=2" width="100%" alt="Hi, I'm Leslie!" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=24&pause=1000&color=D49AB5&center=true&vCenter=true&width=435&lines=designer+%2B+developer;creative;welcome+to+my+little+corner of the internet!" />
+<img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=24&pause=1000&color=D49AB5&center=true&vCenter=true&width=600&lines=designer+%2B+developer;creative;welcome+to+my+little+corner!" alt="Animated introduction" />
 
 🎀 Web Design Engineering + Graphic Design
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-F4DCE5?style=for-the-badge&logo=googlechrome&logoColor=80596D)](https://lesliemejia.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FBF3E4?style=for-the-badge&logo=linkedin&logoColor=80596D)](https://www.linkedin.com/in/lesliemmejia/)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-F4DCE5?style=for-the-badge)](https://lesliemejia.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FBF3E4?style=for-the-badge)](https://www.linkedin.com/in/lesliemmejia/)
 </div>
 
 ---
