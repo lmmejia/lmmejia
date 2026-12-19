@@ -42,6 +42,17 @@
 
 ---
 
+
+### ୨ৎ my little coding corner
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/lmmejia/lmmejia/output/snake.svg" width="100%" alt="My contribution snake" />
+
+<sub>always learning, creating &amp; building ♡</sub>
+
+</div>
+
 <div align="center">
 
 ♡ thanks for stopping by! ♡
