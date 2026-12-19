@@ -8,6 +8,7 @@
 🎀 Web Design Engineering + Graphic Design
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-F4DCE5?style=for-the-badge&logo=googlechrome&logoColor=80596D)](https://lesliemejia.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FBF3E4?style=for-the-badge&logo=linkedin&logoColor=80596D)](https://www.linkedin.com/in/lesliemmejia/)
 
 </div>
 
