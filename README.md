@@ -1,9 +1,9 @@
 
 <div align="center">
 
-# ♡ hi, i'm leslie! ♡
+<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Leslie! Designer and developer." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=24&pause=1000&color=D49AB5&center=true&vCenter=true&width=435&lines=designer+%2B+developer;creative+human;welcome+to+my+little+corner!" />
+<img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=24&pause=1000&color=D49AB5&center=true&vCenter=true&width=435&lines=designer+%2B+developer;creative;welcome+to+my+little+corner of the internet!" />
 
 🎀 Web Design Engineering + Graphic Design
 
@@ -29,7 +29,6 @@
 ![React](https://img.shields.io/badge/React-FBF3E4?style=for-the-badge&logo=react&logoColor=80596D)
 ![Next.js](https://img.shields.io/badge/Next.js-F4DCE5?style=for-the-badge&logo=nextdotjs&logoColor=80596D)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FBF3E4?style=for-the-badge&logo=javascript&logoColor=80596D)
-![Python](https://img.shields.io/badge/Python-F4DCE5?style=for-the-badge&logo=python&logoColor=80596D)
 ![Firebase](https://img.shields.io/badge/Firebase-FBF3E4?style=for-the-badge&logo=firebase&logoColor=80596D)
 ![Git](https://img.shields.io/badge/Git-F4DCE5?style=for-the-badge&logo=git&logoColor=80596D)
 
