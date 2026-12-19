@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Leslie! Designer and developer." />
+<img src="./assets/banner.svg?v=2" width="100%" alt="Hi, I'm Leslie!" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=24&pause=1000&color=D49AB5&center=true&vCenter=true&width=435&lines=designer+%2B+developer;creative;welcome+to+my+little+corner of the internet!" />
 
